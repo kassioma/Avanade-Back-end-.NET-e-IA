@@ -1,0 +1,28 @@
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA.deps.json
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA.runtimeconfig.json
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA.dll
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA.pdb
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.AssemblyInfoInputs.cache
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.AssemblyInfo.cs
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.csproj.CoreCompileInputs.cache
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.dll
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/refint/Avanade - Back-end com .NET e IA.dll
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.pdb
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.genruntimeconfig.cache
+/Users/kassioalves/Estudo/Avanade - Back-end com .NET e IA/obj/Debug/net9.0/ref/Avanade - Back-end com .NET e IA.dll
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA.deps.json
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA.runtimeconfig.json
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA.dll
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/bin/Debug/net9.0/Avanade - Back-end com .NET e IA.pdb
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.AssemblyInfoInputs.cache
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.AssemblyInfo.cs
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.csproj.CoreCompileInputs.cache
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.dll
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/refint/Avanade - Back-end com .NET e IA.dll
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.pdb
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/Avanade - Back-end com .NET e IA.genruntimeconfig.cache
+/Users/kassioalves/Estudo/Avanade-Back-end-.NET-e-IA/obj/Debug/net9.0/ref/Avanade - Back-end com .NET e IA.dll

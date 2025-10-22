@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avanade - Back-end com .NET e IA", "Avanade - Back-end com .NET e IA.csproj", "{750C2D87-F9D8-03BB-77A3-34B514551473}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{750C2D87-F9D8-03BB-77A3-34B514551473}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{750C2D87-F9D8-03BB-77A3-34B514551473}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{750C2D87-F9D8-03BB-77A3-34B514551473}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{750C2D87-F9D8-03BB-77A3-34B514551473}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {11A0CCA7-85DE-4A31-874C-0373BA65CF7F}
+	EndGlobalSection
+EndGlobal
